@@ -1,0 +1,134 @@
+        <article class="service">
+          <span class="icon">D</span>
+          <h3>DVR & NVR Setup</h3>
+          <p>Recording system installation, storage configuration, playback setup, and basic user guidance.</p>
+        </article>
+        <article class="service">
+          <span class="icon">M</span>
+          <h3>Mobile Viewing</h3>
+          <p>Remote camera viewing setup on mobile so you can check your premises when you are away.</p>
+        </article>
+        <article class="service">
+          <span class="icon">N</span>
+          <h3>Network & IP Cameras</h3>
+          <p>IP camera, router, switch, and internet-based security system setup for modern surveillance needs.</p>
+        </article>
+        <article class="service">
+          <span class="icon">S</span>
+          <h3>Security Upgrades</h3>
+          <p>Improve old camera systems with better coverage, cleaner wiring, higher resolution, or added storage.</p>
+        </article>
+        <article class="service">
+          <span class="icon">R</span>
+          <h3>Repair & Support</h3>
+          <p>Help with camera display issues, recording problems, adapter faults, cable checks, and maintenance visits.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split" id="solutions">
+      <div>
+        <div class="section-head">
+          <h2>Security That Fits Your Place</h2>
+          <p>
+            MI Infotech helps choose the right number of cameras, recording setup, and monitoring options
+            for your location instead of giving every customer the same package.
+          </p>
+        </div>
+        <ul class="checks">
+          <li>Site-based camera coverage planning</li>
+          <li>Clean installation for home and commercial spaces</li>
+          <li>Support for new systems and existing CCTV setups</li>
+          <li>Guidance for camera angles, storage, and mobile access</li>
+        </ul>
+      </div>
+      <div class="areas" aria-label="Common installation locations">
+        <div class="area">Homes & Apartments</div>
+        <div class="area">Retail Shops</div>
+        <div class="area">Offices</div>
+        <div class="area">Warehouses</div>
+        <div class="area">Schools</div>
+        <div class="area">Parking Areas</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head center">
+        <h2>Why Choose MI Infotech</h2>
+        <p>A small local firm with a direct, practical approach to camera installation and service.</p>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-item">
+          <span class="icon">1</span>
+          <h3>Local Support</h3>
+          <p>Based in Gwalior, making it easier to discuss site needs and get support after installation.</p>
+        </article>
+        <article class="trust-item">
+          <span class="icon">2</span>
+          <h3>Clear Coverage</h3>
+          <p>Camera locations are planned to cover entrances, counters, parking, blind spots, and key movement areas.</p>
+        </article>
+        <article class="trust-item">
+          <span class="icon">3</span>
+          <h3>Neat Setup</h3>
+          <p>Installation is arranged to keep wiring cleaner, devices accessible, and day-to-day use simple.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-head center">
+        <h2>Contact MI Infotech</h2>
+        <p>Visit the office or share your requirement for CCTV camera installation and security solutions.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-box">
+          <h3>Office Address</h3>
+          <div class="detail">
+            <strong>MI Infotech</strong>
+            <p>
+              202 Rajbaag Complex, Unit-B,<br>
+              Manohar Enclave, City Center,<br>
+              Gwalior, Madhya Pradesh - 474011
+            </p>
+          </div>
+          <div class="detail">
+            <strong>Business</strong>
+            <p>CCTV cameras, installation, surveillance setup, and security solutions.</p>
+          </div>
+          <div class="detail">
+            <strong>Phone / Email</strong>
+            <p>Add your phone number and email here when ready.</p>
+          </div>
+          <div class="detail">
+            <a class="button" href="https://www.google.com/maps/search/?api=1&query=202%20Rajbaag%20Complex%20Unit-B%20Manohar%20Enclave%20City%20Center%20Gwalior%20474011" target="_blank" rel="noopener">Open Map</a>
+          </div>
+        </div>
+
+        <div class="enquiry-box">
+          <h3>For a Fast Quote</h3>
+          <p class="note">Customers can share these details when they contact MI Infotech.</p>
+          <ul class="quote-list">
+            <li>Location type: home, shop, office, school, warehouse, or apartment</li>
+            <li>Approximate number of cameras needed</li>
+            <li>Indoor, outdoor, night vision, or mobile viewing requirement</li>
+            <li>New installation, repair, upgrade, or maintenance visit</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <iframe
+        title="MI Infotech location map"
+        src="https://maps.google.com/maps?q=202%20Rajbaag%20Complex%20Unit-B%20Manohar%20Enclave%20City%20Center%20Gwalior%20474011&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MI Infotech. CCTV Camera Installation & Security Solutions in Gwalior.</p>
+  </footer>
+</body>
+</html>
